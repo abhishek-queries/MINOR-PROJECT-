@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urban Mobility &amp; Ride-Hailing Analytics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="nav">
+<div class="logo"><span>🚖</span><div>Urban Mobility<small>Ride-Hailing Analytics</small></div></div>
+<a href="#overview" data-v="overview">🏠 Overview</a><a href="#dashboard" data-v="dashboard">📊 Dashboard</a><a href="#segments" data-v="segments">👥 Segmentation</a><a href="#explorer" data-v="explorer">🔎 Data Explorer</a><a href="#sql" data-v="sql">🗄️ SQL Lab</a><a href="#team" data-v="team">🎓 Team</a>
+<div class="sp"></div><button class="btn" id="theme" type="button">🌓 Theme</button>
+</aside>
+<main>
+
+<section class="view" id="v-overview">
+<div class="hero"><span class="tag">B.Tech · AI &amp; Data Science</span><span class="tag">Poornima University, Jaipur</span><span class="tag">2023–2027</span>
+<h1>Urban Mobility &amp; Ride-Hailing Analytics</h1>
+<p>Turn raw ride data into decision-ready insight: demand patterns, customer segments, revenue and operational trends.</p>
+<a class="btn p" href="#dashboard" style="text-decoration:none;display:inline-block">Open dashboard →</a></div>
+<div class="grid g5" id="ovk"></div>
+<h2 style="margin-top:28px">Project pipeline</h2><p class="sub">Click a stage to see what happens there.</p>
+<div class="steps" id="steps"></div>
+<div class="card" id="stepd" style="margin-top:14px"></div>
+<div class="grid g2" style="margin-top:20px">
+<div class="card"><h3>Minor project (MVP)</h3>Data cleaning · EDA · SQL analytics &amp; KPIs · Customer segmentation · Power BI dashboard</div>
+<div class="card"><h3>Major project (future)</h3>Demand prediction · Hotspot prediction · Recommendations · Full web application</div>
+</div>
+<div style="margin-top:16px"><span class="pill">Python</span><span class="pill">Pandas</span><span class="pill">SQL</span><span class="pill">scikit-learn</span><span class="pill">K-Means</span><span class="pill">Power BI</span><span class="pill">GitHub</span></div>
+</section>
+
+<section class="view" id="v-dashboard">
+<h2>Interactive dashboard</h2><p class="sub">Click any bar, donut slice or chip to filter everything. Hover for details.</p>
+<div class="chips" id="vchips"></div>
+<div class="chips"><select id="fz"></select><select id="ft"><option value="all">All day</option><option value="morning">Morning (5–11)</option><option value="afternoon">Afternoon (12–16)</option><option value="evening">Evening (17–21)</option><option value="night">Night (22–4)</option></select><button class="btn" id="reset" type="button">Reset filters</button><span id="act"></span></div>
+<div class="grid g5" id="kpis"></div>
+<div class="grid g2" style="margin-top:16px">
+<div class="card"><h3>Rides by hour</h3><div id="c1"></div></div>
+<div class="card"><h3>Rides by zone</h3><div id="c2"></div></div>
+<div class="card"><h3>Vehicle mix (rides)</h3><div id="c3" style="max-width:300px;margin:auto"></div><div class="chips" id="leg" style="justify-content:center;margin:8px 0 0"></div></div>
+<div class="card"><h3>Revenue by day (₹)</h3><div id="c4"></div></div>
+</div>
+<div class="card" style="margin-top:16px"><h3>Demand heatmap: hour × day</h3><div id="hm"></div></div>
+<p class="note">Demo data: 4,000 synthetic rides generated in your browser. The real project replaces this with the cleaned dataset behind the Power BI dashboard.</p>
+</section>
+
+<section class="view" id="v-segments">
+<h2>Customer segmentation (K-Means)</h2><p class="sub">Customers grouped by ride frequency and average fare. Hover a point, click a legend item to isolate a cluster.</p>
+<div class="chips"><label>Clusters k = <b id="kv">3</b> <input id="k" type="range" min="2" max="5" value="3"></label><button class="btn" id="rerun" type="button">🎲 New random seed</button><button class="btn" id="elbow" type="button">Compare k (silhouette)</button></div>
+<div class="grid g2">
+<div class="card"><h3>Rides vs. average fare</h3><div id="sc"></div><div class="chips" id="sleg" style="margin:8px 0 0"></div></div>
+<div class="card"><h3>Cluster summary</h3><div class="wrap"><table id="ct"></table></div><p class="note" id="met"></p><div id="elb"></div></div>
+</div>
+</section>
+
+<section class="view" id="v-explorer">
+<h2>Data explorer</h2><p class="sub">Search and sort the ride records. Respects the dashboard filters.</p>
+<div class="chips"><input type="search" id="q" placeholder="Search vehicle, zone, ride ID…"><span class="note" id="cnt"></span></div>
+<div class="card"><div class="wrap"><table id="tb"></table></div>
+<div class="chips" style="margin:12px 0 0;justify-content:space-between"><button class="btn" id="pv" type="button">← Prev</button><span id="pg" class="note"></span><button class="btn" id="nx" type="button">Next →</button></div></div>
+</section>
+
+<section class="view" id="v-sql">
+<h2>SQL lab</h2><p class="sub">Pick a query and run it on the full dataset.</p>
+<div class="chips" id="qs"></div>
+<pre id="qt"></pre><button class="btn p" id="run" type="button">▶ Run query</button>
+<div class="card" style="margin-top:14px"><div class="wrap"><table id="qr"></table></div></div>
+</section>
+
+<section class="view" id="v-team">
+<h2>Team</h2><p class="sub">Submitted to the Department of Computer Science &amp; Engineering, Poornima University, Jaipur.</p>
+<div class="grid g3" id="tm"></div>
+</section>
+</main>
+<div id="tip"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
